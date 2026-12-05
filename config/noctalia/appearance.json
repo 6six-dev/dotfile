@@ -1,0 +1,47 @@
+{
+  "corner_radius_scale": 2.0,
+  "palette": {
+    "error": "#FFB4AB",
+    "hover": "#B7CCB4",
+    "on_error": "#690005",
+    "on_hover": "#233523",
+    "on_primary": "#333116",
+    "on_secondary": "#323124",
+    "on_surface": "#E6E2DD",
+    "on_surface_variant": "#CAC6B9",
+    "on_tertiary": "#233523",
+    "outline": "#49473D",
+    "primary": "#CCC8A1",
+    "secondary": "#CBC7B4",
+    "shadow": "#000000",
+    "surface": "#000000",
+    "surface_variant": "#141411",
+    "tertiary": "#B7CCB4"
+  },
+  "session": {
+    "actions": [
+      {
+        "action": "lock"
+      },
+      {
+        "action": "logout"
+      },
+      {
+        "action": "lock_and_suspend"
+      },
+      {
+        "action": "reboot"
+      },
+      {
+        "action": "shutdown",
+        "variant": "destructive"
+      }
+    ]
+  },
+  "theme_mode": "dark",
+  "version": 1,
+  "wallpaper": {
+    "fill_mode": "crop",
+    "path": "/var/lib/noctalia-greeter/wallpaper.jpg"
+  }
+}
